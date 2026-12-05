@@ -33,7 +33,7 @@
   <meta name="twitter:image" content="https://demo.cardinaltech.ai/video/cardinal_demo_v10_poster.jpg">
   <meta name="twitter:image:alt" content="Cardinal AI demo still: a buy price and a buy verdict.">
 
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; media-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src https://plausible.io; connect-src https://plausible.io; img-src 'self'; media-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
 
   <style>
     :root {
@@ -187,6 +187,9 @@
       .cta { transition: none; }
     }
   </style>
+
+  <!-- Analytics: Plausible (privacy-friendly, no cookies, no consent banner) -->
+  <script defer data-domain="demo.cardinaltech.ai" src="https://plausible.io/js/script.tagged-events.outbound-links.js"></script>
 </head>
 <body>
   <div class="wrap">
